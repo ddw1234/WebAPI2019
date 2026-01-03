@@ -1,0 +1,48 @@
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+artifacts/
+
+# Rider / JetBrains
+.idea/
+*.DotSettings.user
+
+# VS Code
+.vscode/
+
+# Publish
+publish/
+
+# Database files
+*.mdf
+*.ldf
+*.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Tooling
+_ReSharper*/
+*.DotSettings
+*.resharper
+
+# Ignore build outputs from test runners
+TestResults/
